@@ -25,8 +25,8 @@ catalogs:
       specifier: 16.4.2
       version: 16.4.2
     ohnejs:
-      specifier: 0.11.0
-      version: 0.11.0
+      specifier: 0.11.1
+      version: 0.11.1
     react:
       specifier: 19.3.1
       version: 19.3.1
@@ -52,10 +52,10 @@ importers:
     dependencies:
       '@ohnejs/cms':
         specifier: 'catalog:'
-        version: 0.7.3(ohnejs@0.11.0)
+        version: 0.7.3(ohnejs@0.11.1)
       ohnejs:
         specifier: 'catalog:'
-        version: 0.11.0
+        version: 0.11.1
     devDependencies:
       '@types/node':
         specifier: 26.6.5
@@ -756,8 +756,8 @@ packages:
       sass:
         optional: true
 
-  ohnejs@0.11.0:
-    resolution: {integrity: sha512-9aIOd6i4cbgVv4w6Z85VnLt/xbGDUqBkrRgHzPpYGcJp7x2InZ88zFh1/42sEx0VBPWecwabXAvznS9mPmKipg==}
+  ohnejs@0.11.1:
+    resolution: {integrity: sha512-psOhejv6U5N+yvvAC9pQFWkSwdFrxkAFIa8p980Mc1qcYFHPMECYoCDaKC5mzGYWNq29Rodm2nLaf6fIriQW2A==}
     engines: {node: '>=26.0.0'}
     hasBin: true
 
@@ -1000,9 +1000,9 @@ snapshots:
 
   '@ohnejs/client@0.4.0': {}
 
-  '@ohnejs/cms@0.7.3(ohnejs@0.11.0)':
+  '@ohnejs/cms@0.7.3(ohnejs@0.11.1)':
     dependencies:
-      ohnejs: 0.11.0
+      ohnejs: 0.11.1
 
   '@ohnejs/next@0.2.1(@ohnejs/client@0.4.0)(@types/react@19.3.0)(next@16.4.2(@types/node@26.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
@@ -1240,7 +1240,7 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  ohnejs@0.11.0: {}
+  ohnejs@0.11.1: {}
 
   oxfmt@0.74.0:
     dependencies:
